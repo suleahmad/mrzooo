@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MRZOOO — Mbuga za Wanyama Tanzania</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a href="#" class="logo">
+        <span class="logo-icon">🦁</span>
+        <span class="logo-text">MRZOOO</span>
+      </a>
+      <button class="nav-toggle" aria-label="Fungua menyu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="#mbuga">Mbuga</a></li>
+        <li><a href="#wanyama">Wanyama</a></li>
+        <li><a href="#watalii">Watalii</a></li>
+        <li><a href="#ramani">Ramani</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-content">
+        <p class="hero-tag">Tanzania · Mbuga za Taifa</p>
+        <h1>Gundua Mbuga za Wanyama</h1>
+        <p class="hero-desc">
+          Tembea Serengeti, Manyara na Mikumi — ona simba, nyati, swala na twiga
+          katika maeneo yao maalum, na ujifunze jinsi watalii wanavyozuru hizi mbuga.
+        </p>
+        <div class="hero-actions">
+          <a href="#mbuga" class="btn btn-primary">Angalia Mbuga</a>
+          <a href="#watalii" class="btn btn-outline">Jinsi ya Kutembelea</a>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <strong>3</strong>
+          <span>Mbuga Kuu</span>
+        </div>
+        <div class="stat">
+          <strong>4+</strong>
+          <span>Aina za Wanyama</span>
+        </div>
+        <div class="stat">
+          <strong>1000+</strong>
+          <span>Watalii kwa Siku</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="mbuga" class="section parks">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-label">Mbuga za Taifa</span>
+          <h2>Serengeti · Manyara · Mikumi</h2>
+          <p>Mbuga tatu maarufu zinazovutia watalii kutoka duniani kote.</p>
+        </header>
+
+        <div class="park-grid">
+          <article class="park-card" data-park="serengeti">
+            <div class="park-image serengeti-img"></div>
+            <div class="park-body">
+              <h3>Hifadhi ya Taifa ya Serengeti</h3>
+              <p class="park-location">📍 Kaskazini-magharibi Tanzania · 14,750 km²</p>
+              <p>
+                Mbuga kubwa zaidi ya wanyama duniani. Uhamiaji wa wanyama wa kila mwaka
+                (Great Migration) huvutia mamilioni ya wanyama na watalii.
+              </p>
+              <ul class="park-highlights">
+                <li>Uhamiaji wa nyumbu na swala</li>
+                <li>Simba wengi katika Seronera</li>
+                <li>Safari za hewa na ardhi</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="park-card" data-park="manyara">
+            <div class="park-image manyara-img"></div>
+            <div class="park-body">
+              <h3>Hifadhi ya Taifa ya Manyara</h3>
+              <p class="park-location">📍 Bonde la Ufa · 330 km²</p>
+              <p>
+                Mbuga ndogo lakini ya ajabu — ziwa la chumvi, misitu ya mninga,
+                na twiga wanaojua kupanda miti!
+              </p>
+              <ul class="park-highlights">
+                <li>Twiga wanaopanda miti</li>
+                <li>Simba wa kupanda miti (nadra)</li>
+                <li>Flamingo kwenye ziwa</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="park-card" data-park="mikumi">
+            <div class="park-image mikumi-img"></div>
+            <div class="park-body">
+              <h3>Hifadhi ya Taifa ya Mikumi</h3>
+              <p class="park-location">📍 Morogoro · 3,230 km²</p>
+              <p>
+                Lango la kusini — karibu na Dar es Salaam. Rahisi kufika,
+                bora kwa safari za siku moja au wikendi.
+              </p>
+              <ul class="park-highlights">
+                <li>Nyati na tembo wengi</li>
+                <li>Uwanja wa wanyama mkubwa (Mkata)</li>
+                <li>Njia ya barabara kupitia mbuga</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="wanyama" class="section animals">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-label">Maeneo Maalum</span>
+          <h2>Wapi Wanyama Wanapatikana</h2>
+          <p>Kila mnyama ana maeneo yake maalum ndani ya kila mbuga.</p>
+        </header>
+
+        <div class="animal-tabs">
+          <button class="animal-tab active" data-animal="simba">🦁 Simba</button>
+          <button class="animal-tab" data-animal="nyati">🐃 Nyati</button>
+          <button class="animal-tab" data-animal="swala">🦌 Swala</button>
+          <button class="animal-tab" data-animal="twiga">🦒 Twiga</button>
+        </div>
+
+        <div class="animal-panels">
+          <article class="animal-panel active" id="panel-simba">
+            <div class="animal-info">
+              <h3>Simba (Panthera leo)</h3>
+              <p>Simba huishi katika makundi (pride). Huwa wanapumzika siku nzima na kuwinda usiku au alfajiri.</p>
+            </div>
+            <div class="location-cards">
+              <div class="location-card">
+                <span class="loc-park">Serengeti</span>
+                <h4>Seronera Valley</h4>
+                <p>Sehemu maarufu zaidi ya kuona simba. Makundi mengi yanapumzika chini ya miti ya acacia.</p>
+                <span class="loc-time">🕐 Asubuhi na jioni — bora zaidi</span>
+              </div>
+              <div class="location-card">
+                <span class="loc-park">Manyara</span>
+                <h4>Misitu ya Mninga</h4>
+                <p>Simba wa kupanda miti — nadra lakini wanaweza kuonekana wakipanda miti ya mninga.</p>
+                <span class="loc-time">🕐 Mchana — katika misitu</span>
+              </div>
+              <div class="location-card">
+                <span class="loc-park">Mikumi</span>
+                <h4>Uwanja wa Mkata</h4>
+                <p>Simba wachache lakini wanaweza kuonekana karibu na ziwa la Mkata na vikundi vya nyati.</p>
+                <span class="loc-time">🕐 Alfajiri — wakati wa uwindaji</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="animal-panel" id="panel-nyati">
+            <div class="animal-info">
+              <h3>Nyati (Syncerus caffer)</h3>
+              <p>Nyati ni mnyama mkubwa na hatari. Huishi katika makundi makubwa karibu na maji.</p>
+            </div>
+            <div class="location-cards">
+              <div class="location-card">
+                <span class="loc-park">Serengeti</span>
+                <h4>Mto Grumeti & Mara</h4>
+                <p>Makundi makubwa ya nyati yanapita mito wakati wa uhamiaji. Maeneo yenye maji.</p>
+                <span class="loc-time">🕐 Mchana — karibu na maji</span>
+              </div>
+              <div class="location-card">
+                <span class="loc-park">Manyara</span>
+                <h4>Ziwa Manyara</h4>
+                <p>Nyati wachache wanapata maji kwenye ukingo wa ziwa, hasa wakati wa kiangazi.</p>
+                <span class="loc-time">🕐 Jioni — kwenye ziwa</span>
+              </div>
+              <div class="location-card">
+                <span class="loc-park">Mikumi</span>
+                <h4>Uwanja wa Mkata</h4>
+                <p>Mikumi ina idadi kubwa ya nyati! Huonekana wazi kwenye savana ya Mkata.</p>
+                <span class="loc-time">🕐 Asubuhi — uwanjani</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="animal-panel" id="panel-swala">
+            <div class="animal-info">
+              <h3>Swala (Antilopini)</h3>
+              <p>Swala ni wanyama wa haraka — Thomson's gazelle, impala, na eland ni aina maarufu.</p>
+            </div>
+            <div class="location-cards">
+              <div class="location-card">
+                <span class="loc-park">Serengeti</span>
+                <h4>Plaini za Kusini</h4>
+                <p>Mamilioni ya swala (Thomson & Grant) katika uhamiaji. Plaini za Nyasarori na Ndutu.</p>
+                <span class="loc-time">🕐 Disemba–Julai — uhamiaji</span>
+              </div>
+              <div class="location-card">
+                <span class="loc-park">Manyara</span>
+                <h4>Msitu wa Mninga</h4>
+                <p>Impala na swala wadogo katika misitu na pembe za mbuga.</p>
+                <span class="loc-time">🕐 Asubuhi — pembezoni</span>
+              </div>
+              <div class="location-card">
+                <span class="loc-park">Mikumi</span>
+                <h4>Savana ya Mikumi</h4>
+                <p>Impala wengi kwenye savana wazi. Rahisi kuona wakati wa safari ya gari.</p>
+                <span class="loc-time">🕐 Mchana — savanani</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="animal-panel" id="panel-twiga">
+            <div class="animal-info">
+              <h3>Twiga (Giraffa camelopardalis)</h3>
+              <p>Twiga ni wanyama warefu duniani. Manyara inajulikana kwa twiga wanaopanda miti!</p>
+            </div>
+            <div class="location-cards">
+              <div class="location-card">
+                <span class="loc-park">Serengeti</span>
+                <h4>Seronera & Central</h4>
+                <p>Twiga wengi katika maeneo yenye miti ya acacia. Huonekana wakila majani ya juu.</p>
+                <span class="loc-time">🕐 Mchana — chini ya miti</span>
+              </div>
+              <div class="location-card highlight">
+                <span class="loc-park">Manyara ⭐</span>
+                <h4>Misitu ya Mninga</h4>
+                <p><strong>Maeneo bora zaidi!</strong> Twiga wanaopanda miti ya mninga — picha ya kipekee duniani.</p>
+                <span class="loc-time">🕐 Mchana — katika msitu</span>
+              </div>
+              <div class="location-card">
+                <span class="loc-park">Mikumi</span>
+                <h4>Kando ya Barabara</h4>
+                <p>Twiga mara nyingi huonekana karibu na barabara kuu ya Morogoro–Iringa.</p>
+                <span class="loc-time">🕐 Asubuhi — kando ya barabara</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="ramani" class="section map-section">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-label">Muonekano wa Mbuga</span>
+          <h2>Ramani ya Maeneo</h2>
+          <p>Bofya mbuga ili kuona maeneo maarufu ya wanyama.</p>
+        </header>
+
+        <div class="map-layout">
+          <div class="map-selector">
+            <button class="map-btn active" data-map="serengeti">Serengeti</button>
+            <button class="map-btn" data-map="manyara">Manyara</button>
+            <button class="map-btn" data-map="mikumi">Mikumi</button>
+          </div>
+
+          <div class="interactive-map">
+            <svg class="map-svg" viewBox="0 0 400 280" aria-label="Ramani ya mbuga">
+              <defs>
+                <linearGradient id="savanna" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" style="stop-color:#c4a35a"/>
+                  <stop offset="100%" style="stop-color:#8b7355"/>
+                </linearGradient>
+              </defs>
+              <rect class="map-bg" width="400" height="280" rx="12"/>
+              <g class="map-spots" id="map-spots"></g>
+            </svg>
+            <div class="map-legend" id="map-legend"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="watalii" class="section tourists">
+      <div class="container">
+        <header class="section-header light">
+          <span class="section-label">Uzoefu wa Watalii</span>
+          <h2>Jinsi Watalii Wanavyotembelea</h2>
+          <p>Kutoka safari za gari hadi safari za hewa — hivi ndivyo wageni wanavyogundua mbuga.</p>
+        </header>
+
+        <div class="tour-timeline">
+          <div class="timeline-step">
+            <div class="step-num">1</div>
+            <div class="step-content">
+              <h3>Kufika & Kuingia</h3>
+              <p>
+                Watalii wanafika kwa ndege (Serengeti/Manyara) au gari (Mikumi kutoka DSM).
+                Wanalipa ada ya kuingia na kuchukua kibali cha mbuga.
+              </p>
+              <ul>
+                <li>Serengeti: Viwanja vya ndege Seronera, Grumeti</li>
+                <li>Manyara: Uwanja wa ndege Lake Manyara</li>
+                <li>Mikumi: Gari kutoka Morogoro (~4 saa)</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-step">
+            <div class="step-num">2</div>
+            <div class="step-content">
+              <h3>Safari ya Gari (Game Drive)</h3>
+              <p>
+                Njia kuu ya kutembelea — gari la safari lenye paa wazi au dirisha kubwa.
+                Mwongozaji na dereva wanaojua njia na mahali pa wanyama.
+              </p>
+              <div class="tour-icons">
+                <span>🚙 Gari la 4×4</span>
+                <span>📷 Picha</span>
+                <span>🧭 Mwongozaji</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-step">
+            <div class="step-num">3</div>
+            <div class="step-content">
+              <h3>Safari za Hewa & Miguu</h3>
+              <p>
+                Serengeti: safari za balloon alfajiri. Manyara: matembezi miguu na kanu.
+                Mikumi: safari za siku moja kutoka hoteli za jirani.
+              </p>
+              <div class="tour-icons">
+                <span>🎈 Balloon</span>
+                <span>🚶 Matembezi</span>
+                <span>🏕️ Kambi</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-step">
+            <div class="step-num">4</div>
+            <div class="step-content">
+              <h3>Makao & Chakula</h3>
+              <p>
+                Lodges na kambi za kifahari (Serengeti), hoteli za kati (Manyara),
+                au kambi za bei nafuu (Mikumi). Chakula cha jioni chini ya nyota.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="visitor-gallery">
+          <h3>Picha za Watalii Wakitembelea</h3>
+          <div class="gallery-grid">
+            <div class="gallery-item g1">
+              <span class="gallery-caption">Safari ya gari — Serengeti</span>
+            </div>
+            <div class="gallery-item g2">
+              <span class="gallery-caption">Kuona twiga — Manyara</span>
+            </div>
+            <div class="gallery-item g3">
+              <span class="gallery-caption">Picha ya simba — Seronera</span>
+            </div>
+            <div class="gallery-item g4">
+              <span class="gallery-caption">Safari ya siku — Mikumi</span>
+            </div>
+            <div class="gallery-item g5">
+              <span class="gallery-caption">Balloon safari — Alfajiri</span>
+            </div>
+            <div class="gallery-item g6">
+              <span class="gallery-caption">Kambi chini ya nyota</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="tips-box">
+          <h3>💡 Vidokezo kwa Watalii</h3>
+          <div class="tips-grid">
+            <div class="tip">
+              <strong>Msimu bora</strong>
+              <p>Jun–Okt (kiangazi) — wanyama karibu na maji. Dis–Mar — uhamiaji kusini Serengeti.</p>
+            </div>
+            <div class="tip">
+              <strong>Vifaa</strong>
+              <p>Binocular, kamera, kinga jua, rangi ya kijani/kahawia (si rangi nzito).</p>
+            </div>
+            <div class="tip">
+              <strong>Sheria</strong>
+              <p>Usishuke gari, usisumbue wanyama, fuata mwongozaji kila wakati.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-icon">🦁</span>
+        <strong>MRZOOO</strong>
+        <p>Mbuga za Wanyama — Tanzania</p>
+      </div>
+      <p class="footer-note">
+        Tovuti ya elimu kuhusu Serengeti, Manyara na Mikumi.
+        Simba · Nyati · Swala · Twiga
+      </p>
+      <p class="copyright">© 2026 MRZOOO. Haki zote zimehifadhiwa.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
